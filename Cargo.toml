@@ -64,7 +64,7 @@ flatbuffers-build = { version = "0.2", default-features = false }
 flatc-fork = { version = "0.6.0", default-features = false }
 futures = { version = "0.3", default-features = false }
 getrandom = { version = "0.4", default-features = false }
-parking_lot = { version = "0.12", default-features = false }
+parking_lot = { version = "0.13", default-features = false }
 proc-macro2 = { version = "1.0", default-features = false }
 quinn = { version = "0.11", default-features = false }
 quote = { version = "1.0", default-features = false }
